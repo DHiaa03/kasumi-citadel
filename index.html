@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><title>Kasumi • The Floating Citadel</title><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><style>/*css*/</style></head>
+<body><div id="view"></div><div class="glass"></div>
+<svg style="display:none"><symbol id="crest" viewBox="0 0 72 72"><circle cx="36" cy="36" r="33" fill="none" stroke="currentColor" stroke-width="1.5"/><g fill="currentColor"><path id="petal" d="M36 34Q17 20 34 9L36 14 38 9Q55 20 36 34Z"/><use href="#petal" transform="rotate(72 36 36)"/><use href="#petal" transform="rotate(144 36 36)"/><use href="#petal" transform="rotate(216 36 36)"/><use href="#petal" transform="rotate(288 36 36)"/></g></symbol></svg>
+<header><button id="home" aria-label="Title screen"><svg width="44" height="44"><use href="#crest"/></svg><span id="place">霞の城</span></button>
+<div class="play" id="compass"></div><div class="tools">
+<button id="time" aria-label="Switch between dusk and night" title="Dusk / Night">☽</button><button id="sound" aria-label="Soundtrack" aria-expanded="false" title="Soundtrack"><i></i><i></i><i></i><i></i><i></i></button>
+<button id="full" aria-label="Fullscreen" title="Fullscreen"><svg viewBox="0 0 24 24"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg></button></div></header>
+<section id="jukebox" hidden>
+ <div class="cap"><small>Soundtrack</small><button id="fold" aria-label="Minimize music">−</button></div>
+ <div id="stream"></div>
+ <div id="audioState" role="status"></div>
+ <div class="sources"><button id="ost">Demon Slayer</button><button id="score">Kasumi</button><button id="browse">Audio file</button><button id="stop">Stop</button></div>
+ <input type="file" id="song" accept="audio/*" hidden>
+ </section><main><div class="line"><span>霞　の　城</span></div><h1>Kasumi</h1><div class="sub">The Floating Citadel</div>
+<button id="start">Enter the castle <span>⟶</span></button></main>
+<div class="intro"><div class="scroll">Scroll to descend</div><span>⌄</span></div>
+<div class="play" id="hud"><div id="aim"></div><div id="notice"></div><div class="guide">W A S D　 Move　　 Drag　 Look　　 Shift　 Run　　 H　 Hide</div>
+<div class="actions"><button id="sit">E　Sit</button><button id="fly">F　Fly</button><button id="map">M　Map</button><button id="help">?</button></div>
+<div class="stick"><div></div></div><div id="vertical"><button data-key="Space">↑</button><button data-key="KeyQ">↓</button></div></div>
+<dialog><button id="close" aria-label="Close">×</button><h2></h2><div id="atlas" hidden>
+ <div class="chart"><svg id="mapArt" viewBox="0 0 640 494" role="group" aria-label="Castle houses and bridges"></svg>
+ <div class="layerBar"><button id="lower" aria-label="Lower floor">−</button><span id="layer"></span><button id="higher" aria-label="Higher floor">+</button></div><div class="strip"><span>◆ You</span><span>◉ Selected house</span><span>═ Bridge</span></div></div>
+ <aside><small>Destination</small><h3 id="house"></h3><div class="levels"></div>
+ </aside>
+ </div><article>
+<p>Walk with <b>W A S D</b> or the touch stick. Hold <b>Shift</b> to run. Walk toward a screen to open it.</p>
+<p>Drag to look around. Use <b>L</b> to capture the mouse and <b>Esc</b> to release.</p>
+<p>Free flight passes through walls. Toggle it with <b>F</b>. Steer with your gaze. Rise with <b>Space</b> and descend with <b>Q</b>. Land on the nearest terrace or bridge.</p>
+<p>Press <b>E</b> to sit down or stand. Use <b>T</b> for night or dusk.</p><p><b>M</b> opens the map. Select a house on the chart, then its room to travel. The chart shows bridges on your selected level. <b>R</b> returns to the starting bridge. <b>H</b> hides controls.</p>
+</article></dialog><script>/*js*/</script></body></html>
+
+

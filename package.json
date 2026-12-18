@@ -1,0 +1,18 @@
+{
+  "name": "kasumi-citadel",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node routes.cjs && node test.cjs && node tea-test.cjs",
+    "test:routes": "node routes.cjs",
+    "test:browser": "node test.cjs && node tea-test.cjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.0"
+  },
+  "description": "A single-player floating citadel in Blender and Three.js"
+}
