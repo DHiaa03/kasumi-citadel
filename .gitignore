@@ -1,0 +1,11 @@
+node_modules/
+.vercel/
+.env
+.env.*
+*.blend[0-9]*
+/*.jpg
+/trailer/*.jpg
+/trailer/*.mp4
+__pycache__/
+.DS_Store
+Thumbs.db
